@@ -1,0 +1,28 @@
+{
+  "unidades-disponiveis": [
+    {
+      "idUnidadeEmpresarial": 1,
+      "idGrupoEconomico": 1,
+      "identificacaoFiscalUnidade": "12.345.678/0001-90",
+      "nomeUnidade": "Fenda do Bikini 1"
+    },
+    {
+      "idUnidadeEmpresarial": 2,
+      "idGrupoEconomico": 1,
+      "identificacaoFiscalUnidade": "12.345.678/0002-80",
+      "nomeUnidade": "Fenda do Bikini 2"
+    }, 
+    {
+      "idUnidadeEmpresarial": 3,
+      "idGrupoEconomico": 1,
+      "identificacaoFiscalUnidade": "12.345.678/0001-10",
+      "nomeUnidade": "Fenda do Bikini 3"
+    },
+    {
+      "idUnidadeEmpresarial": 4,
+      "idGrupoEconomico": 1,
+      "identificacaoFiscalUnidade": "12.345.678/0002-04",
+      "nomeUnidade": "Fenda do Bikini 4"
+    }
+  ]
+}
